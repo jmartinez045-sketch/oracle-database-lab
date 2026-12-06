@@ -1,0 +1,14 @@
+== EVIDENCIA alumno=E007 hora=2026-12-06T17:29:35Z origen=t6/C07_provocar
+== EVIDENCIA contenedor=2f22e171a21e dbid=1509902213 arranque=2026-12-06T16:32:51 scn=12430322
+[APP] 
+[APP] T6_APP> SET ECHO OFF
+[APP] 
+[APP] PL/SQL procedure successfully completed.
+[APP] 
+[APP] RESULTADO
+[APP] --------------------------------------------------------------------------------------------------------------
+[APP] Búsquedas hechas: 1
+[APP] 
+[APP] 1 row selected.
+[APP] 
+Búsquedas registradas por la web (C07_V1): 40
