@@ -1,0 +1,19 @@
+== EVIDENCIA alumno=E007 hora=2026-12-06T17:21:36Z origen=t6/C05_provocar
+== EVIDENCIA contenedor=2f22e171a21e dbid=1509902213 arranque=2026-12-06T16:32:51 scn=12428882
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET SERVEROUTPUT OFF TIMING ON
+SYS@FREE> SET TERMOUT OFF
+SYS@FREE> SELECT sql_id, executions, ROUND(elapsed_time / 1000) AS ms, buffer_gets AS gets, rows_processed AS filas
+  2    FROM v$sql WHERE sql_text LIKE 'SELECT /*+ GATHER_PLAN_STATISTICS LEADING(c p) USE_NL%t6_c05_nl%';
+
+SQL_ID        EXECUTIONS         MS       GETS      FILAS
+------------- ---------- ---------- ---------- ----------
+bnag9ywujxy3q          1       4788     646283      60115
+
+1 row selected.
+
+SYS@FREE> EXIT
