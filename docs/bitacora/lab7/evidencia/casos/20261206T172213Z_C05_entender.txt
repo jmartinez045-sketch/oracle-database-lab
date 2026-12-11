@@ -1,0 +1,16 @@
+== EVIDENCIA alumno=E007 hora=2026-12-06T17:22:13Z origen=t6/C05_entender
+== EVIDENCIA contenedor=2f22e171a21e dbid=1509902213 arranque=2026-12-06T16:32:51 scn=12428922
+
+SYS@FREE> ALTER SESSION SET CONTAINER = FREEPDB1;
+
+Session altered.
+
+SYS@FREE> SET ECHO OFF
+
+SQL_ID           MS_EJEC  GETS_EJEC      FILAS GETS_POR_FILA
+------------- ---------- ---------- ---------- -------------
+bnag9ywujxy3q       4788     646283      60115          10.8
+
+1 row selected.
+
+-- Lectura: unas 10 lecturas lógicas por fila devuelta. ¿De dónde salen? El plan lo dice (columna Starts).
